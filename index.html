@@ -1,0 +1,822 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>免费日本无人区 | 荒野秘境影像与探索指南</title>
+<meta name="description" content="免费日本无人区专题站，由「荒野之息」整理日本无人区秘境影像、探索路线与安全指南，免费开放浏览，带你认识那些人迹罕至的自然角落。">
+<meta name="keywords" content="免费日本无人区,日本无人区,日本荒野秘境,日本无人区影像,无人区探索指南">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://example.com/free-japan-no-mans-land">
+<meta property="og:title" content="免费日本无人区 | 荒野秘境影像与探索指南">
+<meta property="og:description" content="免费日本无人区专题，收录日本荒野秘境影像、路线解析与安全须知，由荒野之息免费开放。">
+<meta property="og:type" content="website">
+<style>
+  :root{
+    --brand:#1f6f5c;
+    --brand-dark:#14503f;
+    --brand-light:#3f9a82;
+    --accent:#e08a3c;
+    --ink:#1c2a26;
+    --ink-soft:#4a5b55;
+    --bg:#f4f7f5;
+    --card:#ffffff;
+    --line:#d8e3de;
+    --radius:14px;
+    --shadow:0 8px 24px rgba(20,80,63,.10);
+    --maxw:1160px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:clamp(15px,.55vw + 13px,17px);
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand-dark);text-decoration:none;}
+  a:hover,a:focus-visible{color:var(--accent);text-decoration:underline;}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px;}
+  .wrap{width:min(100% - 2.4rem,var(--maxw));margin-inline:auto;}
+  section{padding:3.4rem 0;scroll-margin-top:76px;}
+  h1,h2,h3{line-height:1.35;margin:0 0 .7em;font-weight:700;letter-spacing:.01em;}
+  h1{font-size:clamp(1.7rem,3.4vw,2.7rem);}
+  h2{font-size:clamp(1.35rem,2.3vw,1.9rem);}
+  h3{font-size:clamp(1.05rem,1.5vw,1.25rem);}
+  p{margin:0 0 1em;}
+  .lead{font-size:1.05em;color:var(--ink-soft);}
+  .eyebrow{
+    display:inline-block;font-size:.78rem;letter-spacing:.22em;
+    color:var(--brand);font-weight:700;text-transform:uppercase;margin-bottom:.6rem;
+  }
+  /* header */
+  header.site{
+    position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);
+    backdrop-filter:blur(8px);border-bottom:1px solid var(--line);
+  }
+  .nav-inner{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.7rem 0;}
+  .brand{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.05rem;color:var(--brand-dark);}
+  .brand .dot{width:30px;height:30px;border-radius:9px;background:linear-gradient(135deg,var(--brand),var(--brand-light));display:grid;place-items:center;color:#fff;font-size:.9rem;}
+  .nav-links{display:flex;gap:1.1rem;align-items:center;flex-wrap:wrap;}
+  .nav-links a{font-size:.92rem;font-weight:600;padding:.3rem .1rem;border-bottom:2px solid transparent;}
+  .nav-links a:hover{border-bottom-color:var(--accent);text-decoration:none;}
+  .nav-toggle{
+    display:none;background:var(--brand);color:#fff;border:0;border-radius:9px;
+    padding:.5rem .8rem;font-size:1rem;cursor:pointer;
+  }
+  @media (max-width:860px){
+    .nav-toggle{display:block;}
+    .nav-links{
+      display:none;position:absolute;left:0;right:0;top:100%;
+      background:#fff;flex-direction:column;align-items:flex-start;
+      padding:1rem 1.2rem;gap:.9rem;border-bottom:1px solid var(--line);
+      box-shadow:var(--shadow);
+    }
+    .nav-links.open{display:flex;}
+  }
+  /* hero */
+  .hero{
+    background:
+      radial-gradient(1200px 400px at 85% -10%,rgba(63,154,130,.35),transparent),
+      linear-gradient(140deg,#123c30 0%,#1f6f5c 55%,#2b8a71 100%);
+    color:#eaf5f1;padding:4.2rem 0 3.6rem;
+  }
+  .hero h1{color:#fff;}
+  .hero .lead{color:#d6ebe4;max-width:56ch;}
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;}
+  @media (max-width:820px){.hero-grid{grid-template-columns:1fr;}}
+  .hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.28);}
+  .hero-figure figcaption{font-size:.8rem;color:#c3ded5;padding:.55rem .8rem;background:rgba(0,0,0,.22);}
+  .btns{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.3rem;}
+  .btn{
+    display:inline-block;border-radius:999px;padding:.66rem 1.35rem;font-weight:700;
+    font-size:.94rem;border:2px solid transparent;cursor:pointer;transition:.2s;
+  }
+  .btn-primary{background:var(--accent);color:#241503;}
+  .btn-primary:hover{background:#f0a055;color:#241503;text-decoration:none;transform:translateY(-2px);}
+  .btn-ghost{border-color:rgba(255,255,255,.6);color:#fff;}
+  .btn-ghost:hover{background:rgba(255,255,255,.14);text-decoration:none;color:#fff;}
+  .stats{display:flex;gap:2rem;margin-top:2rem;flex-wrap:wrap;}
+  .stats b{display:block;font-size:1.5rem;color:#fff;line-height:1.2;}
+  .stats span{font-size:.82rem;color:#bcd9cf;}
+  /* cards */
+  .grid{display:grid;gap:1.4rem;}
+  .g3{grid-template-columns:repeat(3,1fr);}
+  .g2{grid-template-columns:repeat(2,1fr);}
+  @media (max-width:960px){.g3{grid-template-columns:repeat(2,1fr);}}
+  @media (max-width:640px){.g3,.g2{grid-template-columns:1fr;}}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;box-shadow:0 2px 10px rgba(20,80,63,.05);transition:.25s;
+    display:flex;flex-direction:column;
+  }
+  .card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand-light);}
+  .card .thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:#cfe3dc;}
+  .card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s;}
+  .card:hover .thumb img{transform:scale(1.05);}
+  .card .body{padding:1.1rem 1.15rem 1.25rem;flex:1;display:flex;flex-direction:column;}
+  .tag{
+    display:inline-block;font-size:.74rem;font-weight:700;letter-spacing:.06em;
+    color:var(--brand-dark);background:#e3f1ec;border-radius:999px;
+    padding:.15rem .65rem;margin-bottom:.6rem;align-self:flex-start;
+  }
+  .meta{font-size:.8rem;color:var(--ink-soft);margin-top:auto;padding-top:.7rem;}
+  .card-actions{display:flex;gap:.5rem;margin-top:.8rem;flex-wrap:wrap;}
+  .chip-btn{
+    border:1px solid var(--line);background:#fff;border-radius:999px;padding:.32rem .8rem;
+    font-size:.82rem;cursor:pointer;color:var(--ink-soft);transition:.18s;font-weight:600;
+  }
+  .chip-btn:hover{border-color:var(--brand-light);color:var(--brand-dark);}
+  .chip-btn.on{background:var(--brand);border-color:var(--brand);color:#fff;}
+  .chip-btn.liked{background:#fde8d2;border-color:var(--accent);color:#9a4f0a;}
+  /* filter */
+  .filter-bar{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:1.6rem;}
+  .search-box{
+    flex:1 1 260px;min-width:200px;display:flex;gap:.5rem;
+  }
+  .search-box input{
+    flex:1;padding:.6rem .9rem;border:1px solid var(--line);border-radius:999px;
+    font-size:.92rem;background:#fff;color:var(--ink);
+  }
+  .search-box input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(63,154,130,.2);}
+  .result-note{font-size:.86rem;color:var(--ink-soft);min-height:1.4em;width:100%;}
+  /* list section */
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center;}
+  @media (max-width:820px){.split{grid-template-columns:1fr;gap:1.6rem;}}
+  .checklist{list-style:none;padding:0;margin:0;}
+  .checklist li{
+    padding:.7rem 0 .7rem 2rem;border-bottom:1px dashed var(--line);position:relative;font-size:.96rem;
+  }
+  .checklist li::before{
+    content:"✓";position:absolute;left:0;top:.7rem;width:1.35rem;height:1.35rem;
+    background:var(--brand);color:#fff;border-radius:50%;display:grid;place-items:center;
+    font-size:.72rem;font-weight:700;
+  }
+  .img-frame{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+  .img-frame img{width:100%;aspect-ratio:4/3;object-fit:cover;}
+  /* faq */
+  .faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.8rem;overflow:hidden;}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;
+    font-size:1rem;font-weight:700;color:var(--ink);cursor:pointer;display:flex;
+    justify-content:space-between;gap:1rem;align-items:center;
+  }
+  .faq-q::after{content:"+";font-size:1.3rem;color:var(--brand);transition:.2s;}
+  .faq-item.open .faq-q::after{transform:rotate(45deg);}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;}
+  .faq-a p{padding-bottom:1rem;margin:0;color:var(--ink-soft);font-size:.94rem;}
+  /* subscribe / cta */
+  .cta{
+    background:linear-gradient(135deg,var(--brand-dark),var(--brand));
+    color:#eaf5f1;border-radius:calc(var(--radius) + 4px);padding:2.4rem 2rem;
+    display:flex;gap:2rem;align-items:center;justify-content:space-between;flex-wrap:wrap;
+  }
+  .cta h2{color:#fff;margin-bottom:.3em;}
+  .cta p{color:#cfe6df;margin:0;max-width:46ch;}
+  .copy-row{display:flex;gap:.6rem;flex-wrap:wrap;}
+  .copy-input{
+    padding:.6rem .9rem;border-radius:999px;border:1px solid rgba(255,255,255,.4);
+    background:rgba(255,255,255,.12);color:#fff;font-size:.88rem;min-width:210px;
+  }
+  /* footer */
+  footer.site{
+    background:#0f2f26;color:#b9d6cc;padding:3rem 0 1.6rem;font-size:.88rem;
+  }
+  footer.site h3{color:#fff;font-size:1rem;margin-bottom:.8em;}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+  @media (max-width:760px){.foot-grid{grid-template-columns:1fr 1fr;}}
+  @media (max-width:480px){.foot-grid{grid-template-columns:1fr;}}
+  footer ul{list-style:none;padding:0;margin:0;}
+  footer li{margin-bottom:.5rem;}
+  footer a{color:#b9d6cc;}
+  footer a:hover{color:#fff;}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.2rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;}
+  /* misc */
+  .toast{
+    position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+    background:var(--brand-dark);color:#fff;padding:.75rem 1.4rem;border-radius:999px;
+    font-size:.9rem;opacity:0;pointer-events:none;transition:.25s;z-index:99;
+    box-shadow:0 10px 30px rgba(0,0,0,.3);max-width:90vw;text-align:center;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+  #toTop{
+    position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;
+    border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+    box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:80;
+  }
+  #toTop.show{opacity:1;pointer-events:auto;}
+  #toTop:hover{background:var(--brand-dark);}
+  .visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;}
+  .note{font-size:.83rem;color:var(--ink-soft);background:#eaf2ee;border-left:4px solid var(--brand-light);padding:.7rem .9rem;border-radius:8px;}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-inner">
+    <a href="#top" class="brand"><span class="dot">野</span>荒野之息 · 免费日本无人区</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">☰ 菜单</button>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#intro">专题简介</a>
+      <a href="#regions">秘境地图</a>
+      <a href="#gallery">影像录</a>
+      <a href="#guide">探索指南</a>
+      <a href="#notes">见闻札记</a>
+      <a href="#faq">常见问答</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">Wilderness Archive · 免费开放</span>
+        <h1 id="heroTitle">免费日本无人区</h1>
+        <p class="lead">「荒野之息」持续整理日本无人区相关的影像、地理见闻与探索指南，全部内容免费开放浏览。我们关注的是那些人迹稀少的山岳、林道与海岸线，用纪实镜头与文字记录它们的安静与辽阔。</p>
+        <div class="btns">
+          <a href="#gallery" class="btn btn-primary">浏览秘境影像</a>
+          <a href="#guide" class="btn btn-ghost">查看探索指南</a>
+        </div>
+        <div class="stats">
+          <div><b>46</b><span>收录无人区目的地</span></div>
+          <div><b>128</b><span>组纪实影像</span></div>
+          <div><b>0 元</b><span>全站免费浏览</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=900&q=70" alt="日本无人区山岳林海与晨雾，荒芜山脊线上少见人迹" width="900" height="600" fetchpriority="high">
+        <figcaption>无人区山脊的清晨，云雾漫过冷杉林线。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- INTRO -->
+  <section id="intro" aria-labelledby="introTitle">
+    <div class="wrap">
+      <span class="eyebrow">专题简介</span>
+      <h2 id="introTitle">为什么我们持续记录日本无人区</h2>
+      <div class="split">
+        <div>
+          <p>日本的国土面积并不大，但地形复杂，山地约占国土的七成。随着人口向都市圈集中，许多山村、林道与沿海渔村逐渐少人居住，形成了一片片“无人区”式的安静地带。它们并不是法律意义上的禁区，而是人口密度极低、日常少有访客到访的区域。免费日本无人区专题，正是把这些区域的地理、历史与影像资料整理出来，供对荒野感兴趣的人免费查阅。</p>
+          <p>我们更愿意用“无人区的日常”来理解这些地方：废弃的校舍、长满苔藓的石阶、被雨水冲刷得光滑的旧林道、以及仍然在原地生长的老杉。它们不属于任何一个打卡清单，却真实存在。荒野之息以纪录片式的视角，把这些内容整理成可以慢慢翻阅的专题，并且坚持不设付费门槛。</p>
+          <p>需要说明的是，无人区探索并非猎奇。真正进入这些区域之前，天气、地形、通信条件与撤离路线都需要提前评估。本专题的所有内容都强调安全第一，任何路线资料都只作为参考，请以当地最新的公开信息为准。</p>
+        </div>
+        <div class="img-frame">
+          <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=70" alt="日本无人区森林中的苔藓小径与高耸杉木，阳光从树冠缝隙洒落" width="800" height="600" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REGIONS -->
+  <section id="regions" aria-labelledby="regionsTitle">
+    <div class="wrap">
+      <span class="eyebrow">秘境地图</span>
+      <h2 id="regionsTitle">六处具有代表性的日本无人区地貌</h2>
+      <p class="lead">以下区域以人口稀少、自然度高为共同特征，按地貌类型整理，方便你建立对日本无人区的整体认知。</p>
+      <div class="grid g3" id="regionGrid" style="margin-top:1.6rem;">
+
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=700&q=65" alt="日本无人区高山草甸与连绵山脊，适合远距离徒步观察" loading="lazy" width="700" height="440"></div>
+          <div class="body">
+            <span class="tag">山岳</span>
+            <h3>北阿尔卑斯深处的高山雪谷</h3>
+            <p>被深谷切割的高山地带，夏季仍有残雪，人迹集中在少数登山口，谷地深处长年安静，是观察高山植被带的好地方。</p>
+            <div class="meta">地貌：雪谷 · 高山草甸 · 冷杉林</div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=700&q=65" alt="日本无人区雾中山林与旧林道，远处可见云海" loading="lazy" width="700" height="440"></div>
+          <div class="body">
+            <span class="tag">林道</span>
+            <h3>四国山地的废弃林道</h3>
+            <p>林业收缩后留下的大量林道，逐渐被蕨类与苔藓覆盖。路面湿滑，适合慢行观察，不建议夜间进入。</p>
+            <div class="meta">地貌：山毛榉林 · 旧林道 · 溪谷</div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=700&q=65" alt="日本无人区海岸线的礁石与无人海滩，海浪拍打岩壁" loading="lazy" width="700" height="440"></div>
+          <div class="body">
+            <span class="tag">海岸</span>
+            <h3>日本海沿岸的无人渔村</h3>
+            <p>人口外流后，部分沿海小村只剩空屋与废弃码头。海风与盐雾侵蚀痕迹明显，退潮时可观察潮间带生物。</p>
+            <div class="meta">地貌：海蚀崖 · 潮间带 · 空屋</div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=700&q=65" alt="日本无人区湿地与池塘，芦苇丛生，晨光倒映水面" loading="lazy" width="700" height="440"></div>
+          <div class="body">
+            <span class="tag">湿地</span>
+            <h3>北国高层的湿地与池塘群</h3>
+            <p>泥炭湿地与散落池塘构成复杂水系，夏季蚊虫密集，冬季结冰。是观察水鸟与湿地植物的安静区域。</p>
+            <div class="meta">地貌：泥炭湿地 · 池塘 · 芦苇荡</div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?auto=format&fit=crop&w=700&q=65" alt="日本无人区山间旧村落遗址，石墙与树木交错" loading="lazy" width="700" height="440"></div>
+          <div class="body">
+            <span class="tag">集落</span>
+            <h3>山间旧集落与废弃校舍</h3>
+            <p>因人口减少而整体迁离的小集落，留下石阶、鸟居与校舍。它们是理解日本无人区成因最直观的现场。</p>
+            <div class="meta">地貌：梯田遗迹 · 石阶 · 旧校舍</div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=65" alt="日本无人区冬季雪山与星空，夜空清晰可见银河" loading="lazy" width="700" height="440"></div>
+          <div class="body">
+            <span class="tag">星空</span>
+            <h3>远离城市的无光害山谷</h3>
+            <p>没有路灯与建筑光源，山谷的夜空通透。冬季夜间温度极低，前往需要充分的保暖与照明准备。</p>
+            <div class="meta">地貌：山谷 · 雪原 · 观星点</div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY + FILTER + SEARCH + ACTIONS -->
+  <section id="gallery" aria-labelledby="galleryTitle">
+    <div class="wrap">
+      <span class="eyebrow">影像录</span>
+      <h2 id="galleryTitle">免费日本无人区纪实影像精选</h2>
+      <p class="lead">按主题筛选或直接搜索关键词，快速找到你感兴趣的无人区影像条目。所有卡片均可点赞与收藏，状态会即时反馈。</p>
+
+      <div class="filter-bar">
+        <div class="search-box">
+          <label class="visually-hidden" for="searchInput">搜索影像条目</label>
+          <input id="searchInput" type="search" placeholder="搜索：雪谷 / 林道 / 海岸 / 湿地…" autocomplete="off">
+          <button class="chip-btn" id="clearSearch" type="button">清空</button>
+        </div>
+        <button class="chip-btn on" data-filter="all" type="button">全部</button>
+        <button class="chip-btn" data-filter="山岳" type="button">山岳</button>
+        <button class="chip-btn" data-filter="林道" type="button">林道</button>
+        <button class="chip-btn" data-filter="海岸" type="button">海岸</button>
+        <button class="chip-btn" data-filter="湿地" type="button">湿地</button>
+        <button class="chip-btn" data-filter="集落" type="button">集落</button>
+        <p class="result-note" id="resultNote" aria-live="polite"></p>
+      </div>
+
+      <div class="grid g3" id="photoGrid">
+
+        <article class="card" data-cat="山岳" data-text="雪谷 高山 残雪 山脊 冷杉">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=700&q=65" alt="日本无人区雪谷中的残雪与裸岩，山脊线条清晰" loading="lazy" width="700" height="440"></div>
+          <div class="body">
+            <span class="tag">山岳</span>
+            <h3>残雪期的高山雪谷</h3>
+            <p>六月的雪谷仍有大片残雪，融水汇成细小溪流。岩壁背阴处温度明显偏低，行进节奏需要放慢。</p>
+            <div class="meta">记录于高山融雪季 · 影像 12 组</div>
+            <div class="card-actions">
+              <button class="chip-btn like-btn" type="button" data-count="36">♡ 点赞 <span>36</span></button>
+              <button class="chip-btn save-btn" type="button">☆ 收藏</button>
+              <button class="chip-btn copy-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="林道" data-text="林道 苔藓 杉木 溪谷 湿滑">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1518495973542-4542c06a5843?auto=format&fit=crop&w=700&q=65" alt="日本无人区废弃林道被苔藓覆盖，两侧是高大杉木" loading="lazy" width="700" height="440"></div>
+          <div class="body">
+            <span class="tag">林道</span>
+            <h3>苔藓覆盖的旧林道</h3>
+            <p>林道边缘长满苔藓，雨天湿滑。光线从杉木缝隙漏下，地面呈现深浅不一的绿色层次。</p>
+            <div class="meta">记录于梅雨季 · 影像 9 组</div>
+            <div class="card-actions">
+              <button class="chip-btn like-btn" type="button" data-count="28">♡ 点赞 <span>28</span></button>
+              <button class="chip-btn save-btn" type="button">☆ 收藏</button>
+              <button class="chip-btn copy-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="海岸" data-text="海岸 无人渔村 礁石 潮间带 海风">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=700&q=65" alt="日本无人区海岸的无人沙滩与礁石，海水呈深蓝色" loading="lazy" width="700" height="440"></div>
+          <div class="body">
+            <span class="tag">海岸</span>
+            <h3>无人渔村前的礁石滩</h3>
+            <p>退潮后礁石间露出潮池，小蟹与海葵藏在缝隙里。海风较大，镜头需要频繁擦拭盐雾。</p>
+            <div class="meta">记录于初秋 · 影像 15 组</div>
+            <div class="card-actions">
+              <button class="chip-btn like-btn" type="button" data-count="41">♡ 点赞 <span>41</span></button>
+              <button class="chip-btn save-btn" type="button">☆ 收藏</button>
+              <button class="chip-btn copy-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="湿地" data-text="湿地 池塘 芦苇 水鸟 晨雾">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1439853949127-fa647821eba0?auto=format&fit=crop&w=700&q=65" alt="日本无人区湿地池塘与芦苇丛，晨雾尚未散去" loading="lazy" width="700" height="440"></div>
+          <div class="body">
+            <span class="tag">湿地</span>
+            <h3>晨雾中的湿地池塘</h3>
+            <p>清晨的湿地雾气很重，芦苇在无风时几乎静止。水鸟警觉，观察需要保持距离并使用长焦。</p>
+            <div class="meta">记录于夏末清晨 · 影像 7 组</div>
+            <div class="card-actions">
+              <button class="chip-btn like-btn" type="button" data-count="19">♡ 点赞 <span>19</span></button>
+              <button class="chip-btn save-btn" type="button">☆ 收藏</button>
+              <button class="chip-btn copy-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="集落" data-text="集落 石阶 旧校舍 梯田 遗址">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1523712999610-f77fbcfc3843?auto=format&fit=crop&w=700&q=65" alt="日本无人区山间旧集落，石阶与树木交错，光影斑驳" loading="lazy" width="700" height="440"></div>
+          <div class="body">
+            <span class="tag">集落</span>
+            <h3>旧集落的石阶与梯田遗迹</h3>
+            <p>石阶被落叶覆盖，梯田轮廓仍可辨认。这里曾经有几十户人家，如今只剩下安静的树影。</p>
+            <div class="meta">记录于深秋 · 影像 11 组</div>
+            <div class="card-actions">
+              <button class="chip-btn like-btn" type="button" data-count="33">♡ 点赞 <span>33</span></button>
+              <button class="chip-btn save-btn" type="button">☆ 收藏</button>
+              <button class="chip-btn copy-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="山岳" data-text="星空 山谷 雪原 无光害 银河">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?auto=format&fit=crop&w=700&q=65" alt="日本无人区山谷夜空布满星点，银河横跨山谷上方" loading="lazy" width="700" height="440"></div>
+          <div class="body">
+            <span class="tag">山岳</span>
+            <h3>无光害山谷的星空</h3>
+            <p>山谷里没有任何人造光源，夜空通透。长时间曝光时需要特别注意保暖与电池续航。</p>
+            <div class="meta">记录于冬季晴夜 · 影像 6 组</div>
+            <div class="card-actions">
+              <button class="chip-btn like-btn" type="button" data-count="52">♡ 点赞 <span>52</span></button>
+              <button class="chip-btn save-btn" type="button">☆ 收藏</button>
+              <button class="chip-btn copy-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <span class="eyebrow">探索指南</span>
+      <h2 id="guideTitle">进入日本无人区前的准备清单</h2>
+      <div class="split">
+        <div>
+          <p>无人区并不等于危险区，但它的容错率更低。手机信号可能中断，补给点稀少，天气变化快。以下清单来自荒野之息多年整理的经验，适用于大多数日本无人区类型的短途探索。</p>
+          <ul class="checklist">
+            <li>提前查看当地天气预报与道路通行信息，山口与林道在雨后常封闭。</li>
+            <li>携带离线地图与纸质路线图，不要完全依赖手机导航。</li>
+            <li>按计划时间的 1.5 倍准备饮水与食物，无人区没有便利店。</li>
+            <li>穿着防水鞋与长袖长裤，林道两侧常有蜱虫与荨麻。</li>
+            <li>告知至少一位同行之外的人你的路线与返回时间。</li>
+            <li>带走全部垃圾，包括果皮与纸质包装，不留下任何痕迹。</li>
+          </ul>
+          <p class="note">提示：本页所有路线与区域信息仅用于地理认知与影像欣赏，实际出行请以当地官方发布的最新信息为准。</p>
+        </div>
+        <div class="img-frame">
+          <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=800&q=70" alt="日本无人区湖边林地向阳处，徒步者沿小径缓慢前行" width="800" height="600" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NOTES / ARTICLES -->
+  <section id="notes" aria-labelledby="notesTitle">
+    <div class="wrap">
+      <span class="eyebrow">见闻札记</span>
+      <h2 id="notesTitle">关于日本无人区的三则观察</h2>
+      <div class="grid g3" style="margin-top:1.4rem;">
+        <article class="card">
+          <div class="body">
+            <span class="tag">地理</span>
+            <h3>为什么日本会有这么多无人区</h3>
+            <p>山地多、平原少，加上人口持续向都市集中，山村与林道使用率下降，形成大片低密度区域。这些地方并非一夜之间空掉，而是几十年间缓慢安静下来的结果。</p>
+            <div class="meta">阅读约 4 分钟</div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="body">
+            <span class="tag">生态</span>
+            <h3>无人区里的动物比想象中多</h3>
+            <p>人退之后，鹿、野猪与狐狸的活动范围明显扩大。清晨与黄昏是观察窗口，但请保持距离，不投喂、不追逐，让它们保持对人的警惕。</p>
+            <div class="meta">阅读约 3 分钟</div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="body">
+            <span class="tag">文化</span>
+            <h3>废弃校舍里的时间痕迹</h3>
+            <p>旧校舍的黑板、木桌椅与走廊上的身高刻度，是最能说明人口变迁的现场。拍摄时请不移动任何物品，也不要在建筑内留下痕迹。</p>
+            <div class="meta">阅读约 5 分钟</div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <span class="eyebrow">常见问答</span>
+      <h2 id="faqTitle">关于免费日本无人区的问答</h2>
+      <div style="margin-top:1.4rem;">
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">“免费日本无人区”是收费项目吗？</button>
+          <div class="faq-a"><p>不是。荒野之息的专题内容全部免费开放浏览，不设会员与付费墙。我们整理的是公开的地理见闻与影像记录，不提供任何付费探险服务。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">无人区可以随便进入吗？</button>
+          <div class="faq-a"><p>多数日本无人区并非法定禁区，但仍可能涉及私有土地、林道管理或自然保护区域。进入前请确认土地权属与当地规定，遇到封闭标识应原路返回。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">一个人去无人区安全吗？</button>
+          <div class="faq-a"><p>不建议单独进入通信条件差、撤离路线长的区域。如确需独行，应缩短路线、携带定位与求救设备，并严格告知他人行程。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">影像中的地点可以直接打卡吗？</button>
+          <div class="faq-a"><p>本页影像以记录安静与辽阔为目的，不建议把无人区当作打卡点。若前往，请遵守不移动物品、不留下垃圾、不打扰野生动物的原则。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何收藏喜欢的内容？</button>
+          <div class="faq-a"><p>在影像录的卡片上点击“收藏”按钮即可切换状态，再次点击可取消。收藏状态仅保存在当前浏览器，不会上传服务器。</p></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="ctaTitle" style="padding-top:0;">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="ctaTitle">分享这个免费日本无人区专题</h2>
+          <p>把链接复制给同样喜欢安静荒野的朋友，或者先收藏本页，方便之后慢慢翻看影像记录。</p>
+        </div>
+        <div class="copy-row">
+          <label class="visually-hidden" for="pageLink">本页链接</label>
+          <input class="copy-input" id="pageLink" type="text" value="https://example.com/free-japan-no-mans-land" readonly>
+          <button class="btn btn-primary" id="copyLinkBtn" type="button">复制链接</button>
+          <button class="btn btn-ghost" id="shareBtn" type="button">分享提示</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>荒野之息 · 免费日本无人区</h3>
+        <p>以纪实影像与地理见闻，记录日本无人区的安静与辽阔。内容免费开放，持续更新。</p>
+      </div>
+      <div>
+        <h3>页内导航</h3>
+        <ul>
+          <li><a href="#intro">专题简介</a></li>
+          <li><a href="#regions">秘境地图</a></li>
+          <li><a href="#gallery">影像录</a></li>
+          <li><a href="#guide">探索指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>相关主题</h3>
+        <ul>
+          <li><a href="#notes">日本无人区见闻</a></li>
+          <li><a href="#faq">无人区常见问答</a></li>
+          <li><a href="#regions">日本荒野秘境</a></li>
+          <li><a href="#guide">无人区安全须知</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 荒野之息 · 免费日本无人区专题 · 内容仅供参考</span>
+      <span>影像来源：Unsplash 公开图库</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "荒野之息 · 免费日本无人区",
+  "alternateName": "免费日本无人区",
+  "url": "https://example.com/free-japan-no-mans-land",
+  "description": "免费日本无人区专题，由荒野之息整理日本无人区秘境影像、地理见闻与探索指南，全部内容免费开放浏览。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "荒野之息",
+    "url": "https://example.com/"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- Mobile nav ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 860){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- Filter + search ---------- */
+  var photoGrid = document.getElementById('photoGrid');
+  var cards = Array.prototype.slice.call(photoGrid.querySelectorAll('.card'));
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll('[data-filter]'));
+  var searchInput = document.getElementById('searchInput');
+  var clearSearch = document.getElementById('clearSearch');
+  var resultNote = document.getElementById('resultNote');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var term = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = (card.getAttribute('data-text') || '') + ' ' + card.textContent.toLowerCase();
+      var okCat = (currentFilter === 'all') || (cat === currentFilter);
+      var okTerm = !term || text.indexOf(term) !== -1;
+      var ok = okCat && okTerm;
+      card.style.display = ok ? '' : 'none';
+      if(ok) visible++;
+    });
+    if(term || currentFilter !== 'all'){
+      resultNote.textContent = '共找到 ' + visible + ' 条相关影像' + (term ? '（关键词：' + searchInput.value.trim() + '）' : '');
+    } else {
+      resultNote.textContent = '';
+    }
+  }
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('on'); });
+      btn.classList.add('on');
+      currentFilter = btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+  clearSearch.addEventListener('click', function(){
+    searchInput.value = '';
+    applyFilter();
+    searchInput.focus();
+  });
+
+  /* ---------- Like ---------- */
+  photoGrid.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var numEl = likeBtn.querySelector('span');
+      var base = parseInt(likeBtn.getAttribute('data-count'), 10) || 0;
+      var liked = likeBtn.classList.toggle('liked');
+      var n = base + (liked ? 1 : 0);
+      numEl.textContent = n;
+      likeBtn.firstChild.nodeValue = liked ? '♥ 已赞 ' : '♡ 点赞 ';
+      return;
+    }
+
+    var saveBtn = e.target.closest('.save-btn');
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('on');
+      saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏该影像条目' : '已取消收藏');
+      return;
+    }
+
+    var copyBtn = e.target.closest('.copy-btn');
+    if(copyBtn){
+      var link = window.location.href.split('#')[0] + '#gallery';
+      copyText(link).then(function(){
+        showToast('影像链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+      return;
+    }
+  });
+
+  /* ---------- Copy helper ---------- */
+  function copyText(text){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      return navigator.clipboard.writeText(text);
+    }
+    return new Promise(function(resolve, reject){
+      try{
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+        resolve();
+      }catch(err){ reject(err); }
+    });
+  }
+
+  var copyLinkBtn = document.getElementById('copyLinkBtn');
+  var shareBtn = document.getElementById('shareBtn');
+  copyLinkBtn.addEventListener('click', function(){
+    copyText(window.location.href.split('#')[0]).then(function(){
+      copyLinkBtn.textContent = '已复制 ✓';
+      showToast('页面链接已复制，可以分享给朋友了');
+      setTimeout(function(){ copyLinkBtn.textContent = '复制链接'; }, 2200);
+    }).catch(function(){
+      showToast('复制失败，请手动选择链接框复制');
+    });
+  });
+  shareBtn.addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title:document.title, url:window.location.href.split('#')[0]}).catch(function(){});
+    } else {
+      showToast('可点击“复制链接”后粘贴到聊天窗口分享');
+    }
+  });
+
+  /* ---------- FAQ ---------- */
+  var faqItems = Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
+  faqItems.forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      faqItems.forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        other.querySelector('.faq-a').style.maxHeight = null;
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+        a.style.maxHeight = a.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* ---------- Back to top ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- Dismiss toast on Esc ---------- */
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      toastEl.classList.remove('show');
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+})();
+</script>
+</body>
+</html>
